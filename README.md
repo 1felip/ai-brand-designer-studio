@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/icon.png" alt="AI Brand Designer Studio" width="140">
+</p>
+
 # AI Brand Designer Studio
 
 Agente de IA **Designer & Estrategista de Branding** operado pelo Claude Code. Clone o repositório, abra a pasta no Claude Code e rode `/onboarding` para criar a identidade visual da sua marca.
